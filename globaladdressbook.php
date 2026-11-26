@@ -253,7 +253,7 @@ class globaladdressbook extends rcube_plugin
         $i = '';
         if (str_contains($str, '%i')) {
             $user_ident = $user->list_emails(true);
-            [$local, $domain] = explode('@', $user_ident['email']);
+            [, $domain] = explode('@', $user_ident['email']);
             $i = $domain;
         }
 
